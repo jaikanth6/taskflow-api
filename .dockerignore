@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.git
+.github
+.env
+coverage
+tests
+logs
+*.md
+.eslintrc.json
+.prettierrc
+docker-compose.yml
